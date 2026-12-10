@@ -1,0 +1,6 @@
+2026-12-10 18:51:58,925 INFO Extracted 111 records from official portal API
+2026-12-10 18:55:12,925 INFO Contact enrichment: attempted=111 visited=111 contacts_found=109 errors=0
+2026-12-10 18:55:13,074 INFO Saved 402 portal records locally; 111 keyword-matching Tracker records; 0 critical exceptions for Manual Review
+2026-12-10 18:55:16,031 INFO Verified 10 appended rows in tracker 'Florida Tracker' (gid=1466561086), range A394:BD403
+2026-12-10 18:55:16,358 INFO Google Sheets sync succeeded: 10 appended rows; 408 cell updates
+2026-12-10 18:55:16,359 INFO Run complete: extracted=111 tracker_rows=111 keyword_matches=6 exceptions=0
