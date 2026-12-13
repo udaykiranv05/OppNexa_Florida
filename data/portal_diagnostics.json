@@ -1,7 +1,7 @@
 {
-  "run_utc": "2026-12-12T18:44:41.237318+00:00",
-  "run_ist": "2026-12-13T00:14:41.237318+05:30",
-  "run_florida": "2026-12-12T13:44:41.237318-05:00",
+  "run_utc": "2026-12-13T18:12:43.626880+00:00",
+  "run_ist": "2026-12-13T23:42:43.626880+05:30",
+  "run_florida": "2026-12-13T13:12:43.626880-05:00",
   "search_url": "https://vendor.myfloridamarketplace.com/search/bids",
   "configured_keyword_count": 19,
   "errors": [],
@@ -37,7 +37,7 @@
   "contact_enrichment": {
     "attempted": 109,
     "visited": 109,
-    "contacts_found": 66,
+    "contacts_found": 107,
     "errors": 0,
     "skipped_no_url": 0
   },
@@ -54,7 +54,7 @@
   "sheets_sync": {
     "status": "success",
     "appended_rows": 0,
-    "updated_cells": 614,
+    "updated_cells": 240,
     "tracker_candidates_sent": 109,
     "manual_review_exceptions_sent": 0,
     "manual_review_rows_appended": 0,
