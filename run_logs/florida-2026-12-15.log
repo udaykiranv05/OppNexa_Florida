@@ -1,0 +1,14 @@
+2026-12-14 19:52:28,352 ERROR Official API extraction failed
+Traceback (most recent call last):
+  File "/home/runner/work/OppNexa_Florida/OppNexa_Florida/main.py", line 612, in main
+    candidates, api_diag = fetch_api_candidates()
+                           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OppNexa_Florida/OppNexa_Florida/main.py", line 534, in fetch_api_candidates
+    payload=dict(base);payload['page']=pn; response=post(endpoint,payload); batch=extract(response)
+                                                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OppNexa_Florida/OppNexa_Florida/main.py", line 490, in post
+    r=session.post(url,json=payload,timeout=40); r.raise_for_status(); return r.json()
+                                                 ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://vendor.myfloridamarketplace.com/mfmp/pub/search/bids
