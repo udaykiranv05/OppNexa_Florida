@@ -1,13 +1,63 @@
 {
-  "run_utc": "2026-12-14T19:52:24.281513+00:00",
-  "run_ist": "2026-12-15T01:22:24.281513+05:30",
-  "run_florida": "2026-12-14T14:52:24.281513-05:00",
+  "run_utc": "2026-12-15T23:38:31.161573+00:00",
+  "run_ist": "2026-12-16T05:08:31.161573+05:30",
+  "run_florida": "2026-12-15T18:38:31.161573-05:00",
   "search_url": "https://vendor.myfloridamarketplace.com/search/bids",
   "configured_keyword_count": 19,
-  "errors": [
-    "Official API extraction failed: 429 Client Error: Too Many Requests for url: https://vendor.myfloridamarketplace.com/mfmp/pub/search/bids"
+  "errors": [],
+  "pages": [
+    {
+      "page": 1,
+      "records_found": 25
+    },
+    {
+      "page": 2,
+      "records_found": 25
+    },
+    {
+      "page": 3,
+      "records_found": 25
+    },
+    {
+      "page": 4,
+      "records_found": 25
+    },
+    {
+      "page": 5,
+      "records_found": 11
+    }
   ],
-  "pages": [],
   "manual_review_policy": "Manual Review contains extraction/data exceptions only; valid unmatched listings remain in Tracker with a screening label. Both Google Sheets tabs are upserted from the corresponding GitHub JSON/CSV records.",
-  "status": "failed_extraction"
+  "method": "official_json_api",
+  "endpoint": "https://vendor.myfloridamarketplace.com/mfmp/pub/search/bids",
+  "count_response": 111,
+  "api_count": 111,
+  "pages_requested": 5,
+  "records_extracted": 111,
+  "contact_enrichment": {
+    "attempted": 111,
+    "visited": 111,
+    "contacts_found": 82,
+    "errors": 0,
+    "skipped_no_url": 0
+  },
+  "candidate_count": 111,
+  "historical_record_count": 433,
+  "matched_candidates_count": 5,
+  "tracker_eligible_count": 111,
+  "unmatched_valid_count": 106,
+  "manual_review_exception_count": 0,
+  "new_records_this_run": 23,
+  "status": "success",
+  "tracker_policy": "All valid portal listings are upserted to Florida Tracker; keyword matches are labeled and unmatched listings are explicitly marked for manual screening. Existing rows and user-owned columns are preserved.",
+  "date_time_policy": "Published/open and closing date-time values are copied from official API fields when available. Source timestamps are preserved; missing times/time zones are left blank rather than guessed.",
+  "sheets_sync": {
+    "status": "success",
+    "appended_rows": 23,
+    "updated_cells": 422,
+    "tracker_candidates_sent": 111,
+    "manual_review_exceptions_sent": 0,
+    "manual_review_rows_appended": 0,
+    "write_verified": true
+  }
 }
