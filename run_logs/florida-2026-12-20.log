@@ -1,0 +1,5 @@
+2026-12-20 09:39:46,109 INFO Extracted 100 records from official portal API
+2026-12-20 09:42:28,353 INFO Contact enrichment: attempted=100 visited=100 contacts_found=99 errors=0
+2026-12-20 09:42:28,545 INFO Saved 457 portal records locally; 100 keyword-matching Tracker records; 0 critical exceptions for Manual Review
+2026-12-20 09:42:32,137 INFO Google Sheets sync succeeded: 0 appended rows; 401 cell updates
+2026-12-20 09:42:32,138 INFO Run complete: extracted=100 tracker_rows=100 keyword_matches=4 exceptions=0
