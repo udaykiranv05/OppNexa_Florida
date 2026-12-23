@@ -1,7 +1,7 @@
 {
-  "run_utc": "2026-12-22T10:38:32.465380+00:00",
-  "run_ist": "2026-12-22T16:08:32.465380+05:30",
-  "run_florida": "2026-12-22T05:38:32.465380-05:00",
+  "run_utc": "2026-12-23T10:39:44.565261+00:00",
+  "run_ist": "2026-12-23T16:09:44.565261+05:30",
+  "run_florida": "2026-12-23T05:39:44.565261-05:00",
   "search_url": "https://vendor.myfloridamarketplace.com/search/bids",
   "configured_keyword_count": 19,
   "errors": [],
@@ -20,28 +20,28 @@
     },
     {
       "page": 4,
-      "records_found": 25
+      "records_found": 20
     }
   ],
   "manual_review_policy": "Manual Review contains extraction/data exceptions only; valid unmatched listings remain in Tracker with a screening label. Both Google Sheets tabs are upserted from the corresponding GitHub JSON/CSV records.",
   "method": "official_json_api",
   "endpoint": "https://vendor.myfloridamarketplace.com/mfmp/pub/search/bids",
-  "count_response": 100,
-  "api_count": 100,
+  "count_response": 95,
+  "api_count": 95,
   "pages_requested": 4,
-  "records_extracted": 100,
+  "records_extracted": 95,
   "contact_enrichment": {
-    "attempted": 100,
-    "visited": 100,
-    "contacts_found": 72,
+    "attempted": 95,
+    "visited": 95,
+    "contacts_found": 94,
     "errors": 0,
     "skipped_no_url": 0
   },
-  "candidate_count": 100,
-  "historical_record_count": 462,
+  "candidate_count": 95,
+  "historical_record_count": 467,
   "matched_candidates_count": 3,
-  "tracker_eligible_count": 100,
-  "unmatched_valid_count": 97,
+  "tracker_eligible_count": 95,
+  "unmatched_valid_count": 92,
   "manual_review_exception_count": 0,
   "new_records_this_run": 5,
   "status": "success",
@@ -50,8 +50,8 @@
   "sheets_sync": {
     "status": "success",
     "appended_rows": 5,
-    "updated_cells": 544,
-    "tracker_candidates_sent": 100,
+    "updated_cells": 454,
+    "tracker_candidates_sent": 95,
     "manual_review_exceptions_sent": 0,
     "manual_review_rows_appended": 0,
     "write_verified": true
