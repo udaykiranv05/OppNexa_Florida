@@ -1,7 +1,7 @@
 {
-  "run_utc": "2026-12-25T10:56:55.187207+00:00",
-  "run_ist": "2026-12-25T16:26:55.187207+05:30",
-  "run_florida": "2026-12-25T05:56:55.187207-05:00",
+  "run_utc": "2026-12-26T10:29:00.096487+00:00",
+  "run_ist": "2026-12-26T15:59:00.096487+05:30",
+  "run_florida": "2026-12-26T05:29:00.096487-05:00",
   "search_url": "https://vendor.myfloridamarketplace.com/search/bids",
   "configured_keyword_count": 19,
   "errors": [
